@@ -1,0 +1,15 @@
+<Configuration>
+  <MappedFolders>
+    <!-- Map the host folder containing the script -->
+    <MappedFolder>
+      <HostFolder>.\</HostFolder>
+      <SandboxFolder>C:\windows-sandbox</SandboxFolder>
+      <ReadOnly>True</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <!-- Run the PowerShell script automatically -->
+    <Command>powershell.exe -ExecutionPolicy Bypass -File "C:\windows-sandbox\InstallWinget.ps1"</Command>
+    <Command>powershell.exe -ExecutionPolicy Bypass -File "C:\windows-sandbox\InstallScoop.ps1"</Command>
+  </LogonCommand>
+</Configuration>
